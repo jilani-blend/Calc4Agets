@@ -1,0 +1,14 @@
+{
+  "name": "sales-app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Sales Application - EPIC-1 Rezule Enquiry Capture (VM2)",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/app.test.js"
+  }
+}
