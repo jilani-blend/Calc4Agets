@@ -1,6 +1,7 @@
 # Architecture Decision Records
 
-Status of all records: **Proposed**. They need human approval before work depends on them.
+Status: **Accepted** on 2026-12-10 by the human (Sameer J, via the comms console): "Use proposed design with a local users table; stack: Node.js + PostgreSQL".
+Stack is Node.js + PostgreSQL (ADR-001, ADR-002); users come from a local users table (ADR-007).
 
 ## ADR-001: Modular monolith: web API + SQL database
 - **Context:** Two small epics, one team of four machines, no scale pressure.
@@ -37,4 +38,4 @@ Status of all records: **Proposed**. They need human approval before work depend
 - **Context:** The assignee list must come from "list of users"; no identity provider is named.
 - **Decision:** Local table with seed data and an admin screen later; the picker reads active users with role `support_agent`. An identity provider can replace it behind the same interface.
 - **Consequences:** Works now; migration needed if SSO is adopted.
-- **Open question for the human:** is there an existing user directory to use?
+- **Decided:** local users table, confirmed by the human on 2026-12-10.
